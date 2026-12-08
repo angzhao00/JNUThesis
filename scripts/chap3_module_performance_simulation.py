@@ -344,15 +344,15 @@ def main() -> None:
         values_array = np.asarray(values)
         ax.bar(x, values_array, bottom=bottoms, width=0.58, label=component, color=color)
         bottoms += values_array
-    ax.set_xticks(x, ["System D", "System M"])
+    ax.set_xticks(x, ["Discrete system", "Integrated system"])
     ax.set_ylabel("O1 transmit-path loss (dB)")
     ax.legend(frameon=False, loc="upper right")
     ax.grid(axis="y", alpha=0.25)
     ax.text(-0.14, 1.05, "(a)", transform=ax.transAxes, fontweight="bold")
 
     ax = axes[0, 1]
-    ax.plot(time_ns, d_waveform_mw, color=ORANGE, label=f"D: {d_peak_summary['mean']:.1f} mW")
-    ax.plot(time_ns, m_waveform_mw, color=TEAL, label=f"M: {m_peak_summary['mean']:.1f} mW")
+    ax.plot(time_ns, d_waveform_mw, color=ORANGE, label=f"Discrete system: {d_peak_summary['mean']:.1f} mW")
+    ax.plot(time_ns, m_waveform_mw, color=TEAL, label=f"Integrated system: {m_peak_summary['mean']:.1f} mW")
     ax.set_xlim(-25, 130)
     ax.set_xlabel("Time relative to SOA command (ns)")
     ax.set_ylabel("O1 power from edge fit (mW)")
@@ -367,7 +367,7 @@ def main() -> None:
         color=[ORANGE, TEAL],
         width=0.58,
     )
-    ax.set_xticks([0, 1], ["System D", "System M"])
+    ax.set_xticks([0, 1], ["Discrete system", "Integrated system"])
     ax.set_ylabel("Measured beat SNR (dB)")
     ax.set_ylim(0, 25)
     ax.grid(axis="y", alpha=0.25)
@@ -398,7 +398,7 @@ def main() -> None:
         zorder=3,
     )
     ax.set_xlabel("Flange loss per joint (dB)")
-    ax.set_ylabel("M-over-D difference (dB)")
+    ax.set_ylabel("Integrated minus discrete (dB)")
     ax.grid(alpha=0.25)
     ax.legend(frameon=False, loc="upper left")
     ax.text(-0.14, 1.05, "(d)", transform=ax.transAxes, fontweight="bold")
