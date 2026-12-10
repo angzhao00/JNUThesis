@@ -23,7 +23,7 @@
 
 传统实验平台多由分立光纤器件搭建，便于更换器件和观察中间节点，但连接点较多，系统体积、装调工作量以及重复插拔后的一致性均可能受到影响。近年来，片上调制器、硅光相干接收和混合集成询问器的出现表明，DAS系统正向小型化与集成化方向发展\cite{cheng2023onchip,jin2024integrated,jin2026hybrid}。
 
-本文的发射光源采用主振荡器功率放大器（master oscillator power amplifier，MOPA）架构。题名中的 ECL--SOA 指基于 MOPA 架构的双输出半导体激光源，简称 MOPA 光源。该光源在20引脚蝶形封装内集成外腔激光器（external-cavity laser，ECL）和半导体光放大器（semiconductor optical amplifier，SOA）。ECL 作为主振荡器，由激光二极管（laser diode，LD）在外腔反馈下产生窄线宽连续光。一路连续光从 LD 端输出，不经过 SOA 放大，用作相干接收的参考光；另一路作为种子光注入 SOA。SOA 放大种子光，并通过注入电流门控在 SOA 端输出探测脉冲。本文将 MOPA 光源与AOM、平衡光电探测器（balanced photodetector，BPD）、偏振分束器（polarization beam splitter，PBS）、$2\times2$耦合器和环形器等器件进行模块级集成，形成DAS一体化收发模组（题名中的收发一体化光电模组）。通过与分立系统开展等条件性能比较，可从光学性能、传感性能、稳定性和工程实现等方面评价集成方案的实际价值。
+本文采用双输出半导体激光器作为发射光源。该激光器采用主振荡器功率放大器（master oscillator power amplifier，MOPA）架构，在20引脚蝶形封装内集成外腔激光器（external-cavity laser，ECL）和半导体光放大器（semiconductor optical amplifier，SOA）。ECL 作为主振荡器，由激光二极管（laser diode，LD）在外腔反馈下产生窄线宽连续光。一路连续光从 LD 端输出，不经过 SOA 放大，用作相干接收的参考光；另一路作为种子光注入 SOA。SOA 放大种子光，并通过注入电流门控在 SOA 端输出探测脉冲。本文将 MOPA 激光器与AOM、平衡光电探测器（balanced photodetector，BPD）、偏振分束器（polarization beam splitter，PBS）、$2\times2$耦合器和环形器等器件进行模块级集成，形成DAS一体化收发模组。通过与分立系统开展等条件性能比较，可从光学性能、传感性能、稳定性和工程实现等方面评价集成方案的实际价值。
 
 \section{国内外研究现状}
 
